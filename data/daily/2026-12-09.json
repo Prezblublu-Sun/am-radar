@@ -1,0 +1,143 @@
+{
+  "schema_version": "v2",
+  "date": "2026-12-09",
+  "date_precision": "day",
+  "papers": [
+    {
+      "source": "arxiv",
+      "id": "http://arxiv.org/abs/2612.15053v1",
+      "doi": "",
+      "arxiv_id": "2612.15053v1",
+      "title": "Aluminium, slip planarity, and notch fatigue performance in Ti alloys",
+      "abstract": "Most jet engine titanium contains sufficient Al (6 wt.% or more) that slip planarity resulting from ordering and/or Ti3Al precipitation is of concern for fatigue performance. Here, the notched (Kt = 1.92) mid-R (0.5) high cycle fatigue performance of Ti-407 (containing 0.85% Al) is found to be superior to that of Ti-6Al-4V despite its much lower yield strength. That is, the net section strength at 10^6 cycles is 460 MPa, 70% of the yield stress of 640 MPa, compared to 375 MPa in Ti-64, 40% of the yield stress of 970 MPa, for roughly equivalent bimodal microstructures and large forging-type macrozone distributions. The dislocation mechanisms observed in both tensile tests and from the subsurface initiating facets show that Ti-64 is subject to strongly planar slip, giving rise to slip steps at the surface in tensile tests, whereas slip in Ti-407 is more homogeneous. It is also shown convincingly using 3D serial sectioning in EBSD that the initiating facet comes from a soft, inclined grain in a macrozone poorly oriented for prism a-type slip.",
+      "authors": [
+        "Oscar J. P. Langdon",
+        "Zachary T. Kloenne",
+        "Orán Magan",
+        "Shelly Conroy",
+        "Jack Donoghue",
+        "Chris Collins",
+        "Rebecca Sandala",
+        "Nigel Martin",
+        "Kate Fox",
+        "David Dye"
+      ],
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "date": "2026-12-09",
+      "date_precision": "day",
+      "url": "http://arxiv.org/abs/2612.15053v1",
+      "cited_by_count": 0,
+      "concepts": [],
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "raw_type": "preprint",
+      "directions": [
+        "ti6al4v_base_mechanical_fatigue"
+      ],
+      "direction": "ti6al4v_base_mechanical_fatigue",
+      "direction_name": "L1 · Ti-6Al-4V Base Mechanical & Fatigue",
+      "routing_matches": {
+        "ti6al4v_base_mechanical_fatigue": [
+          "Ti-6Al-4V",
+          "Ti 6Al 4V",
+          "yield strength",
+          "fatigue",
+          "high cycle fatigue"
+        ]
+      },
+      "llm": {
+        "priority": "Low",
+        "relevance_level": "Peripheral",
+        "read_action": "Background only",
+        "relevance_to_user": "该文研究锻造Ti-6Al-4V与Ti-407的缺口高周疲劳与滑移平面性机制，可为理解增材Ti-6Al-4V疲劳裂纹萌生提供机理背景，但不涉及增材制造工艺。",
+        "why_not_core": "The alloys are conventionally forged, not additively manufactured, so the paper provides no LPBF/EBM/DED process-state Ti-6Al-4V mechanical or fatigue data and no build-defect, residual-stress, or anisotropy analysis relevant to AM.",
+        "validation_kind": "mechanical_testing",
+        "flags": {
+          "has_experimental_validation": true,
+          "has_uncertainty_quantification": false,
+          "is_patient_specific": false,
+          "is_review": false
+        },
+        "tags": [
+          "notch fatigue",
+          "slip planarity",
+          "Ti-6Al-4V",
+          "Ti-407",
+          "macrozones",
+          "facet initiation",
+          "EBSD serial sectioning",
+          "high cycle fatigue"
+        ],
+        "summary_zh": {
+          "motivation": "探究低铝含量对钛合金缺口疲劳性能与滑移模式的影响。",
+          "method": "对比Ti-407与Ti-6Al-4V在Kt=1.92、R=0.5下的缺口高周疲劳行为，并结合拉伸试验、断口分析与三维EBSD表征位错机制。",
+          "result": "Ti-407的10^6循环净截面强度达屈服强度的70%，显著高于Ti-64的40%，因其滑移更均匀而非强平面滑移。",
+          "validation": "锻造试样的缺口疲劳试验、拉伸测试与三维序列切片EBSD断口表征。"
+        },
+        "summary_en": {
+          "motivation": "Aluminium content in titanium alloys promotes ordering and Ti3Al precipitation, which is suspected to degrade fatigue performance through planar slip, motivating a comparison of low-Al and high-Al alloys.",
+          "method": "Notched (Kt = 1.92) mid-R high-cycle fatigue tests, tensile testing, and fractography combined with three-dimensional serial-sectioning EBSD were used to correlate dislocation behaviour with subsurface facet initiation in Ti-407 and Ti-6Al-4V with comparable bimodal microstructures.",
+          "result": "Despite a substantially lower yield strength, Ti-407 sustained 460 MPa net section stress at 10^6 cycles (70% of yield) versus 375 MPa (40% of yield) for Ti-6Al-4V, reflecting homogeneous rather than strongly planar slip and facet initiation from a soft grain in a macrozone poorly oriented for prismatic slip.",
+          "validation": "Experimental validation by notched fatigue testing, tensile tests, and three-dimensional EBSD serial sectioning of the initiating facets."
+        },
+        "key_terms": [
+          {
+            "en": "notch fatigue",
+            "zh": "缺口疲劳"
+          },
+          {
+            "en": "slip planarity",
+            "zh": "滑移平面性"
+          },
+          {
+            "en": "Ti-6Al-4V",
+            "zh": "Ti-6Al-4V合金"
+          },
+          {
+            "en": "Ti-407",
+            "zh": "Ti-407合金"
+          },
+          {
+            "en": "macrozones",
+            "zh": "宏观区域"
+          },
+          {
+            "en": "facet initiation",
+            "zh": "小平面裂纹萌生"
+          },
+          {
+            "en": "high cycle fatigue",
+            "zh": "高周疲劳"
+          },
+          {
+            "en": "serial sectioning EBSD",
+            "zh": "序列切片电子背散射衍射"
+          }
+        ]
+      },
+      "schema_version": "v2",
+      "scorer_version": "v3",
+      "first_seen_at": "2026-12-10T19:58:12Z"
+    }
+  ],
+  "counts": {
+    "fetched_total": 1,
+    "by_source": {
+      "arxiv": 1
+    },
+    "after_dedup": 1,
+    "after_routing": 1,
+    "by_direction": {
+      "ti6al4v_base_mechanical_fatigue": 1
+    },
+    "routed_by_source": {
+      "arxiv": 1
+    },
+    "scored": 1,
+    "priority_counts": {
+      "Low": 1
+    }
+  }
+}
