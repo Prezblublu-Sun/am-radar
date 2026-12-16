@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-16T00:36:22+00:00",
-  "git_commit": "d8aa8c8",
-  "run_status": "failed",
+  "run_id": "2026-12-16T15:31:42+00:00",
+  "git_commit": "6296434",
+  "run_status": "success",
   "quality_flags": [
-    "fetched_zero",
-    "arxiv_returned_zero",
+    "low_fetch_count",
+    "zero_routed",
     "pubmed_returned_zero"
   ],
   "config": {
@@ -20,7 +20,7 @@
   },
   "packages": {
     "arxiv": "4.1.1",
-    "openai": "3.69.1",
+    "openai": "3.71.0",
     "pyzotero": "1.18.0",
     "requests": "2.34.2",
     "PyYAML": "6.0.5"
@@ -78,8 +78,8 @@
     }
   },
   "counts": {
-    "fetched": 0,
-    "after_dedup": 0,
+    "fetched": 35,
+    "after_dedup": 35,
     "after_routing": 0,
     "by_direction": {
       "ti6al4v_base_mechanical_fatigue": 0,
